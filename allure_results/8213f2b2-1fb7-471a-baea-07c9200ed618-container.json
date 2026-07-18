@@ -1,0 +1,1 @@
+{"uuid": "7e02b370-25b0-462e-9853-1b56052dc3f1", "children": ["1cbcbdc0-93de-4095-a761-c49f49c9fa9a"], "befores": [{"name": "setup_method", "status": "passed", "start": 1784403035515, "stop": 1784403045623}], "afters": [{"name": "setup_method::<lambda>", "start": 1784403045781}], "start": 1784403035515, "stop": 1784403045781}
