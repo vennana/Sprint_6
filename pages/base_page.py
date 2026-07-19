@@ -3,6 +3,7 @@ from selenium.webdriver.support import expected_conditions as EC
 from selenium.common.exceptions import TimeoutException
 import allure
 
+
 class BasePage:
     def __init__(self, driver):
         self.driver = driver
