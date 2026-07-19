@@ -36,7 +36,7 @@ class MainPage(BasePage):
     def click_question(self, question_number):
         question_locator = self.get_question_locator(question_number)
         question = self.wait_for_element_clickable(question_locator)
-        self.scroll_to_element(question)
+        self.scroll_to_element_center(question)
         question.click()
         self.wait.until(
             EC.visibility_of_element_located(self.get_answer_locator(question_number))

@@ -1,3 +1,0 @@
-Текущий URL (страница заказа): https://qa-scooter.education-services.ru/order
-Клик по логотипу 'Самоката' перенаправляет на главную страницу
-Новый URL: https://qa-scooter.education-services.ru/
