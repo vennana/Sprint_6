@@ -1,5 +1,5 @@
 class OrderData:
-    BASE_URL = "https://qa-scooter.education-services.ru/"
+    
     ORDER_SETS = [
         {
             "name": "Иван",
@@ -27,14 +27,3 @@ class OrderData:
     
     SUCCESS_MESSAGE = "Заказ оформлен"
     
-    @classmethod
-    def get_order_data(cls, index=0):
-        return cls.ORDER_SETS[index]
-    
-    @classmethod
-    def get_all_order_sets(cls):
-        return cls.ORDER_SETS
-    
-    @classmethod
-    def get_success_message(cls):
-        return cls.SUCCESS_MESSAGE
